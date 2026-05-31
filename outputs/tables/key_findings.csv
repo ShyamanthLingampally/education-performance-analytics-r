@@ -1,0 +1,5 @@
+finding,detail
+best_holdout_rmse_model,Stepwise regression had the lowest holdout RMSE at approximately 70.72.
+economic_disadvantage_pattern,Average SAT scores decreased as economic disadvantage increased.
+high_sat_separation,Attending College Pct and Economically Disadvantaged Pct separated high SAT schools better than the first two PCA components.
+recommended_model,Stepwise regression balances predictive accuracy with fewer predictors.
